@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Job Application (Web)</h2>
+        <form action="#" method="post">
+            <div class="row">
+                <div class="input-group">
+                    <label>First Name</label>
+                    <input type="text" placeholder="Enter First Name...">
+                </div>
+                <div class="input-group">
+                    <label>Last Name</label>
+                    <input type="text" placeholder="Enter Last Name...">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Enter Email...">
+                </div>
+                <div class="input-group">
+                    <label>Job Role</label>
+                    <select>
+                        <option value="">Select Job Role</option>
+                        <option value="developer">Web Developer</option>
+                        <option value="designer">UI/UX Designer</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="input-group full-width">
+                <label>Address</label>
+                <textarea rows="3" placeholder="Enter Address"></textarea>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>City</label>
+                    <input type="text" placeholder="Enter City Name...">
+                </div>
+                <div class="input-group">
+                    <label>Pincode</label>
+                    <input type="number" placeholder="Enter Pincode Name...">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>D.O.B</label>
+                    <input type="date" value="2022-01-10">
+                </div>
+                <div class="input-group">
+                    <label>Upload Your CV</label>
+                    <input type="file" id="cv-upload">
+                </div>
+            </div>
+
+            <div class="button-container">
+                <button type="submit" class="apply-btn">Apply Now</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
